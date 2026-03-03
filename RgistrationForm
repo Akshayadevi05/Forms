@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset {
+            width: 80%;
+            padding: 20px;
+            height: auto;
+            margin-left: 10%;
+            margin-top: 10%;
+            margin-bottom: 10%;
+            margin-right: 10%;
+            font-size: 140%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form action="action.php" method="post">
+        <fieldset>
+            <legend>Registration Form</legend>
+
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" required minlength="3" maxlength="50"
+                placeholder="Enter your first Name"><br>
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="last-name" required minlength="3" maxlength="50"
+                placeholder="Enter your last name"><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required> <br>
+
+            <label for="pwd">password:</label>
+            <input type="password" id="pwd" name="pwd" required minlength="3" maxlength="50"
+                placeholder="Enter your password"> <br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="gender" name="gender">Female
+            <input type="radio" id="gender" name="gender">Male <br>
+
+            <label for="mail">email:</label>
+            <input type="text" id="mail" name="mail" required minlength="3" maxlength="50"
+                placeholder="Enter your email id"> <br>
+
+            <label for="course">Select a course:</label>
+            <select>
+                <option>Java full stack development</option>
+                <option>Python full stack development</option>
+                <option>Mern full stack development</option>
+                <option>Dot net</option>
+            </select> <br>
+
+            <label for="edu">Qualification:</label>
+            <select>
+                <option>Enginering</option>
+                <option>Bsc</option>
+                <option>Msc</option>
+                <option>Diplomo</option>
+                <option>Hsc</option>
+            </select> <br>
+
+            <label for="stream">Mention Stream:</label>
+            <select>
+                <option>Tamil</option>
+                <option>English</option>
+                <option>Chemistry</option>
+                <option>Computer science</option>
+                <option>CSe</option>
+                <option>EEE</option>
+            </select> <br>
+
+            <label for="passed">Passed out year:</label>
+            <select>
+                <option>2023</option>
+                <option>2024</option>
+                <option>2025</option>
+                <option>2026</option>
+            </select> <br>
+
+            <label for="marks">Enter CGPA:</label>
+            <input type="number" id="marks" name="marks" required> <br>
+
+            <label for="file">Choose a file:</label>
+            <input type="file" id="file" name="file"> <br>
+
+            <input type="reset"> <input type="submit">
+
+  </fieldset>
+    </form>
+</body>
+
+</html>
